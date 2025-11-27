@@ -128,7 +128,7 @@ overlayForMoreBlogQuickLinks.addEventListener('click', function(){
     moreBlogQuickLinks.style.transition = '.5s';
 })
 
-// popular blog button scripting ends here you
+// popular blog button scripting ends here
 
 
 
